@@ -1,0 +1,45 @@
+{
+  "instance": "bb288-midswap-corr-p4e-3-q6e-3-v1-dev",
+  "mode": "debug",
+  "shots": 200,
+  "rounds": 18,
+  "parameters": {
+    "q": 0.006,
+    "c": 0.368,
+    "p": 0.004,
+    "n": 288
+  },
+  "experiments": [
+    {
+      "detectors": 5184,
+      "lossable": 5472,
+      "files": {
+        "circuit": {
+          "name": "Z.stim",
+          "bytes": 853987,
+          "sha256": "589765bdcfd14c4122834313eae1afce98a92c0a088f9955a60b14a42a3ce49c"
+        },
+        "dem_base": {
+          "name": "Z.base.dem",
+          "bytes": 15400737,
+          "sha256": "32b4013bd37c58c8870ee3384356ccb4091954cb64bbafaefdfeb518dda96ec0"
+        },
+        "envelopes": {
+          "name": "Z.envelopes.json",
+          "bytes": 7224761,
+          "sha256": "6f24939a6b7cfe936f0e2d0a25f33b67c3b97b08ceeefc5c562b34ab949762fb"
+        },
+        "dets": {
+          "name": "Z.dev.dets.b8",
+          "bytes": 129600,
+          "sha256": "acbba63f7f27d98ed80571ddbeebdc2082bb166b0eee877fe6e2a5ba80d43117"
+        },
+        "loss": {
+          "name": "Z.dev.loss.b8",
+          "bytes": 136800,
+          "sha256": "953eb00f4db56532c16a380e56faf18f7fede2f85deb82452ec0f9c3844bf2f2"
+        }
+      }
+    }
+  ]
+}

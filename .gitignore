@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.dylib
+.DS_Store
+.env*
+*.b8
+*.npz
+*.csv
+*.jsonl
+*.pem
+*.key
+/build/
+/src/phase11/build/
+/src/phase7/practice/

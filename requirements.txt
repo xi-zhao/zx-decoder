@@ -1,0 +1,4 @@
+numpy==2.2.6
+scipy==1.15.3
+stim==1.16.0
+feed-qec==0.2.0
